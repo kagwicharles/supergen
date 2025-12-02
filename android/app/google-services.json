@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392065628910",
+    "project_id": "supergen-49298",
+    "storage_bucket": "supergen-49298.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392065628910:android:2489fea5ad89302fca51ff",
+        "android_client_info": {
+          "package_name": "com.bongabot.supergen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuWaa7a8QUL_RwiN1u5_zUD9gnked97DA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
